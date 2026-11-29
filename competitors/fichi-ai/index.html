@@ -19,7 +19,7 @@
 <link rel="stylesheet" href="/assets/css/style.css">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <style>
-.fichi-review a:not(.card) { color: var(--accent-light); text-decoration: underline; }
+.fichi-review a { color: var(--accent-light); text-decoration: underline; }
 .fichi-review .page-rating { flex-wrap: wrap; }
 .fichi-review .browser-window img, .fichi-screenshot img { height: auto; }
 .fichi-screenshot { margin: 20px 0 24px; }
@@ -162,21 +162,23 @@
 </script>
 </head>
 <body>
-<header class="header"></header>
+<header class="header">
+<div class="header-inner"><div class="logo">Топ<span>Нейросети</span></div></div>
+</header>
 
 <main class="page fichi-review">
-<nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a> <span class="bc-sep">›</span> <a href="/competitors/">Агрегаторы</a> <span class="bc-sep">›</span> <span aria-current="page">FICHI.AI</span></nav>
+<div class="breadcrumbs"><span>Главная</span> <span class="bc-sep" aria-hidden="true">›</span> <span>Агрегаторы</span> <span class="bc-sep" aria-hidden="true">›</span> <span aria-current="page">FICHI.AI</span></div>
 <h1>FICHI.AI - агрегатор нейросетей</h1>
 <div class="page-rating">
 <span class="stars big-stars" aria-hidden="true">★★★★★</span>
 <span class="rating-value">4,8 из 5</span>
-<a href="https://yandex.ru/maps/org/fichi_ai/40382867496/">Оценка в Яндекс Картах</a>
+<span>Оценка в Яндекс Картах</span>
 </div>
 
 <div class="browser-window">
 <div class="browser-bar">
 <div class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-<div class="browser-url"><a href="https://fichi.ai?ref=6924b948b088262b5ceac3a4" rel="nofollow">fichi.ai</a></div>
+<div class="browser-url">fichi.ai</div>
 </div>
 <img src="screenshots/interface.webp" alt="Главный экран FICHI.AI с чатом и выбором нейросети" width="2048" height="1151">
 </div>
@@ -195,7 +197,7 @@
 <h2 id="about">О FICHI.AI</h2>
 <p>FICHI.AI - российский агрегатор текстовых нейросетей и генераторов изображений, видео и музыки. Пользователь пополняет единый баланс и работает с моделями в одном русскоязычном кабинете.</p>
 <p>Сервис доступен из России без VPN и принимает российские карты. Минимальное пополнение баланса составляет 299 ₽.</p>
-<p>В <a href="https://fichi.ai/rating">каталоге нейросетей</a> есть ChatGPT 6 Astra, Claude, Gemini 3.8 Flash, GPT Image, Nano Banana, Midjourney, FLUX, Kling, Wan, Seedance и Suno. В одном чате можно переключаться между моделями с сохранением контекста. Для длинных диалогов доступно сжатие контекста. На отдельные нейросети сервис проводит акции со скидками до 70%.</p>
+<p>В каталоге нейросетей есть ChatGPT 6 Astra, Claude, Gemini 3.8 Flash, GPT Image, Nano Banana, Midjourney, FLUX, Kling, Wan, Seedance и Suno. В одном чате можно переключаться между моделями с сохранением контекста. Для длинных диалогов доступно сжатие контекста. На отдельные нейросети сервис проводит акции со скидками до 70%.</p>
 </section>
 
 <section class="seo-extra" aria-labelledby="features">
@@ -212,13 +214,13 @@
 <ul>
 <li><strong>Агент</strong> подбирает и запускает нейросеть по описанию задачи.</li>
 <li><strong>Документы</strong> - договоры, инструкции, отчёты и коммерческие предложения. Можно загрузить свой файл.</li>
-<li><a href="https://fichi.ai/tables">Таблицы</a> - расчёты, планы и сводки, редактирование загруженных таблиц.</li>
-<li><a href="https://fichi.ai/presentations">Презентации</a> - дизайнерский режим и каталог шаблонов.</li>
-<li><a href="https://fichi.ai/sites">Сайты</a> - лендинги по описанию, публикация на своём домене и кабинет заявок.</li>
-<li><a href="https://fichi.ai/photo-editor">Фоторедактор</a> - обработка изображений.</li>
-<li><a href="https://fichi.ai/video-editor">Видеоредактор</a> - монтаж и доработка роликов.</li>
-<li><a href="https://fichi.ai/voiceover">Озвучка</a> - перевод текста в речь и речи в текст.</li>
-<li><a href="https://fichi.ai/modules/research/new">Глубокое исследование</a> - анализ темы по нескольким источникам со структурированным выводом.</li>
+<li><strong>Таблицы</strong> - расчёты, планы и сводки, редактирование загруженных таблиц.</li>
+<li><strong>Презентации</strong> - дизайнерский режим и каталог шаблонов.</li>
+<li><strong>Сайты</strong> - лендинги по описанию, публикация на своём домене и кабинет заявок.</li>
+<li><strong>Фоторедактор</strong> - обработка изображений.</li>
+<li><strong>Видеоредактор</strong> - монтаж и доработка роликов.</li>
+<li><strong>Озвучка</strong> - перевод текста в речь и речи в текст.</li>
+<li><strong>Глубокое исследование</strong> - анализ темы по нескольким источникам со структурированным выводом.</li>
 </ul>
 <figure class="fichi-screenshot">
 <img src="screenshots/tools.webp" alt="Каталог инструментов для работы с текстом и медиа" width="2048" height="1155" loading="lazy" decoding="async">
@@ -233,7 +235,7 @@
 </ul>
 
 <h3>ИИ-ассистенты</h3>
-<p>В <a href="https://fichi.ai/bots">каталоге ассистентов</a> есть помощники для текстов и маркетинга, учёбы, документов, аналитики, творчества и обработки фото. Можно создать своего ассистента и задать ему роль, правила и стиль ответов.</p>
+<p>В каталоге ассистентов есть помощники для текстов и маркетинга, учёбы, документов, аналитики, творчества и обработки фото. Можно создать своего ассистента и задать ему роль, правила и стиль ответов.</p>
 <figure class="fichi-screenshot">
 <img src="screenshots/assistants.webp" alt="Примеры ИИ-ассистентов в каталоге FICHI.AI" width="2048" height="1151" loading="lazy" decoding="async">
 </figure>
@@ -251,7 +253,7 @@
 
 <section class="seo-extra" aria-labelledby="tariffs">
 <h2 id="tariffs">Тарифы FICHI.AI</h2>
-<p>В «Гибком» тарифе баланс пополняется по мере необходимости. Подписки включают ежемесячные токены и скидку на их докупку. <a href="https://fichi.ai/tariffs">Тарифы на сайте FICHI.AI</a>.</p>
+<p>В «Гибком» тарифе баланс пополняется по мере необходимости. Подписки включают ежемесячные токены и скидку на их докупку.</p>
 <p id="tariffs-scroll-hint" class="fichi-table-hint">Прокрутите таблицу вправо, чтобы увидеть все условия.</p>
 <div class="fichi-table-scroll" role="region" aria-label="Тарифы и включённые возможности" aria-describedby="tariffs-scroll-hint" tabindex="0">
 <table class="compare-table fichi-tariffs">
@@ -286,7 +288,7 @@
 
 <section class="seo-extra" aria-labelledby="partners">
 <h2 id="partners">Партнёрская программа</h2>
-<p>FICHI.AI предлагает программу для вебмастеров и авторов. Партнёр размещает свою ссылку и получает вознаграждение за пользователей, которые по ней пришли и оплатили тариф. По данным предоставленного обзора, товарный фид позволяет отслеживать конверсии по тарифу и сроку предоплаты. <a href="https://fichi.ai/nr/docs/r/pravovaya-informacziya/referral">Условия программы</a>.</p>
+<p>FICHI.AI предлагает программу для вебмастеров и авторов. Партнёр размещает свою ссылку и получает вознаграждение за пользователей, которые по ней пришли и оплатили тариф. По данным предоставленного обзора, товарный фид позволяет отслеживать конверсии по тарифу и сроку предоплаты.</p>
 <figure class="fichi-screenshot">
 <img src="screenshots/partners.webp" alt="Экран реферальной программы FICHI.AI" width="1210" height="1312" loading="lazy" decoding="async">
 <figcaption>Пример условий реферальной программы на момент подготовки обзора.</figcaption>
@@ -295,7 +297,7 @@
 
 <section class="seo-extra" id="reviews" aria-labelledby="user-reviews">
 <h2 id="user-reviews">Отзывы пользователей</h2>
-<p>В отзывах, опубликованных на сайте FICHI.AI, пользователи отмечают возможность работать без VPN, оплачивать сервис обычной картой и переключаться между моделями в одном интерфейсе. <a href="https://fichi.ai?ref=6924b948b088262b5ceac3a4" rel="nofollow">Отзывы на сайте FICHI.AI</a>.</p>
+<p>В отзывах, опубликованных на сайте FICHI.AI, пользователи отмечают возможность работать без VPN, оплачивать сервис обычной картой и переключаться между моделями в одном интерфейсе.</p>
 <figure class="fichi-screenshot">
 <img src="screenshots/reviews.webp" alt="Отзывы пользователей, опубликованные на сайте FICHI.AI" width="2048" height="907" loading="lazy" decoding="async">
 </figure>
@@ -349,46 +351,15 @@
 </table>
 </section>
 
-<section class="related-block">
-<h2>Другие агрегаторы</h2>
-<div class="card-grid">
-<a href="/competitors/aily/" class="card">
-<img src="https://stiva.ai/media/e2c811e3-a0b8-407c-b11c-85fd2c5d8576-aily.png" alt="Aily" loading="lazy">
-<div class="card-body">
-<span class="badge badge-aggregator">Агрегатор</span>
-<strong>Aily</strong>
-<span class="card-rating">★★★☆☆ 2.9</span>
-</div>
-</a>
-<a href="/competitors/air-fail/" class="card">
-<img src="https://stiva.ai/media/23660bcb-6492-4e41-8b27-7d1a83a6cad5-air-fail.png" alt="Air Fail" loading="lazy">
-<div class="card-body">
-<span class="badge badge-aggregator">Агрегатор</span>
-<strong>Air Fail</strong>
-<span class="card-rating">★★★☆☆ 2.7</span>
-</div>
-</a>
-<a href="/competitors/era2/" class="card">
-<img src="https://stiva.ai/media/5fb0b458-32dd-4eae-9cc0-d58cba921396-era2.png" alt="Era2" loading="lazy">
-<div class="card-body">
-<span class="badge badge-aggregator">Агрегатор</span>
-<strong>Era2</strong>
-<span class="card-rating">★★★☆☆ 2.9</span>
-</div>
-</a>
-<a href="/competitors/floctor/" class="card">
-<img src="https://stiva.ai/media/e663b522-f0be-44de-baac-6cd0c5c47f3e-floctor.png" alt="Floctor" loading="lazy">
-<div class="card-body">
-<span class="badge badge-aggregator">Агрегатор</span>
-<strong>Floctor</strong>
-<span class="card-rating">★★★☆☆ 2.6</span>
-</div>
-</a>
-</div>
-</section>
 </main>
-<footer class="footer"></footer>
-<script src="/assets/js/main.js"></script>
-<script src="/assets/js/components.js"></script>
+<footer class="footer">
+<div class="footer-inner">
+<div class="footer-col">
+<div class="logo">Топ<span>Нейросети</span></div>
+<p>Каталог нейросетей 2026: обзоры, отзывы, рейтинги.</p>
+<p>© 2026 ТопНейросети</p>
+</div>
+</div>
+</footer>
 </body>
 </html>
