@@ -280,7 +280,7 @@ a.card .card-body strong{font-size:16px;color:var(--text);line-height:1.3}
 /* ===== Categories Dropdown Nav ===== */
 .nav-dropdown-wrap{position:relative;display:inline-flex;align-items:center}
 .nav-dropdown{display:none;position:absolute;top:100%;right:0;background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px;min-width:560px;max-width:680px;z-index:300;box-shadow:0 8px 24px rgba(0,0,0,.4);flex-direction:row;gap:16px}
-.nav-dropdown-wrap:hover .nav-dropdown{display:flex}
+.nav-dropdown-wrap:hover .nav-dropdown,.nav-dropdown-wrap:focus-within .nav-dropdown{display:flex}
 .nav-dropdown-col{flex:1;min-width:120px}
 .nav-dropdown-col h5{font-size:13px;font-weight:700;color:var(--accent);margin-bottom:8px;text-transform:uppercase;letter-spacing:.5px}
 .nav-dropdown-col a{display:block;padding:4px 0;color:var(--text-muted);font-size:13px;text-decoration:none;transition:color .15s}
@@ -320,7 +320,8 @@ a.card .card-body strong{font-size:16px;color:var(--text);line-height:1.3}
 @media(max-width:768px){
 .header-inner{flex-wrap:wrap;gap:12px}
 .nav{display:none;width:100%;flex-direction:column;order:3}
-.nav.nav-open{display:flex}
+.nav.nav-open{display:flex;max-height:calc(100dvh - 72px);overflow:auto;overscroll-behavior:contain}
+.nav-dropdown-wrap{display:block}
 .nav-link{padding:10px 16px}
 .hamburger{display:flex;order:1}
 .nav-dropdown{position:static;display:flex;flex-direction:column;min-width:100%;box-shadow:none;border:none;padding:0 0 0 16px}

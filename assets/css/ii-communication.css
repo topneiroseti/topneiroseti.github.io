@@ -1,0 +1,82 @@
+.page.communication {
+  max-width: 960px;
+}
+
+.communication-heading {
+  margin-bottom: 28px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.communication .communication-lead {
+  max-width: 72ch;
+  font-size: 1.1rem;
+  line-height: 1.65;
+}
+
+.communication .communication-note,
+.communication .communication-table-hint {
+  color: var(--text-muted);
+  font-size: .875rem;
+}
+
+.communication article a {
+  color: #b69cff;
+  text-underline-offset: 3px;
+}
+
+.communication article a:hover {
+  color: #d7caff;
+  text-decoration: underline;
+}
+
+.communication-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.communication-jump a {
+  padding: 5px 12px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.communication-section {
+  margin-block: 28px;
+  scroll-margin-top: 85px;
+}
+
+.communication-section p,
+.communication-section li {
+  max-width: 76ch;
+}
+
+.communication-table {
+  overflow-x: auto;
+  margin-bottom: 24px;
+}
+
+.communication-table table {
+  min-width: 560px;
+  margin-bottom: 0;
+}
+
+.communication-table td {
+  vertical-align: top;
+}
+
+.communication-table-hint {
+  display: none;
+}
+
+.communication-related {
+  margin-top: 32px;
+}
+
+@media (max-width: 600px) {
+  .communication-table-hint {
+    display: block;
+  }
+}

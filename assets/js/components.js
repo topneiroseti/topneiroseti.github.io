@@ -67,6 +67,7 @@
               '<a href="/categories/programming/">Вайбкодинг</a>'+
               '<a href="/categories/agents/">ИИ-агенты</a>'+
               '<a href="/categories/api/">API</a>'+
+              '<a href="/ii-communication/">ИИ-Общение</a>'+
             '</div>'+
           '</div>'+
         '</div>'+
