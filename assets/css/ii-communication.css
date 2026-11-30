@@ -15,6 +15,7 @@
 }
 
 .communication .communication-note,
+.communication .communication-method,
 .communication .communication-table-hint {
   color: var(--text-muted);
   font-size: .875rem;
@@ -41,6 +42,11 @@
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: 8px;
+}
+
+.communication .communication-method {
+  max-width: 76ch;
+  margin-top: 16px;
 }
 
 .communication-section {
@@ -82,25 +88,25 @@
   text-decoration: underline;
 }
 
-.communication-picks {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+.communication-review {
+  margin-block: 36px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
 }
 
-.communication-pick {
-  padding: 16px;
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  background: var(--card);
+.communication-review h2 {
+  margin: 0 0 6px;
+  font-size: clamp(1.5rem, 3vw, 2rem);
 }
 
-.communication-pick h3 {
-  margin-top: 0;
+.communication .communication-review-summary {
+  color: var(--text-muted);
+  margin-bottom: 18px;
 }
 
-.communication-pick p:last-child {
-  margin-bottom: 0;
+.communication-review .communication-links {
+  flex-wrap: wrap;
+  margin-top: 18px;
 }
 
 .communication-screenshot {
@@ -141,11 +147,5 @@
 @media (max-width: 730px) {
   .communication-table-hint {
     display: block;
-  }
-}
-
-@media (max-width: 680px) {
-  .communication-picks {
-    grid-template-columns: minmax(0, 1fr);
   }
 }
