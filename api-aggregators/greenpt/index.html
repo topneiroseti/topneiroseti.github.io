@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GreenPT — API языковых моделей, регионы и тарифы</title>
+<meta name="description" content="Как подключить GreenPT через OpenAI SDK, выбрать регион обработки запросов и узнать стоимость работы с моделями.">
+<meta property="og:title" content="GreenPT — API языковых моделей">
+<meta property="og:description" content="Адреса API для ЕС и США, документация и единицы тарификации.">
+<meta property="og:url" content="https://topneiroseti.github.io/api-aggregators/greenpt/">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://topneiroseti.github.io/api-aggregators/greenpt/">
+<link rel="stylesheet" href="/assets/css/style.css">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+</head>
+<body>
+<header class="header"></header>
+<div class="page-layout">
+<div class="page-content">
+<nav class="breadcrumbs" aria-label="Хлебные крошки"><a href="/">Главная</a> <span class="bc-sep">›</span> <a href="/api-aggregators/">API агрегаторы</a> <span class="bc-sep">›</span> <span>GreenPT</span></nav>
+<h1>GreenPT</h1>
+<p>GreenPT предоставляет доступ к языковым моделям с открытыми весами через API, совместимый с OpenAI. Сервис также поддерживает распознавание речи, создание эмбеддингов и ранжирование результатов поиска.</p>
+<div class="info-box">
+<p><strong>Официальный сайт:</strong> <a href="https://greenpt.com/api">GreenPT API</a></p>
+<p><strong>Документация:</strong> <a href="https://docs.greenpt.ai/get-started">Примеры запросов</a></p>
+</div>
+<h2>Как выбрать регион</h2>
+<p>При работе с OpenAI SDK укажите ключ GreenPT, идентификатор модели и базовый URL. <a href="https://docs.greenpt.ai/regions">Регион обработки</a> зависит от адреса API.</p>
+<ul>
+<li>Евросоюз (по умолчанию) — <code>https://api.greenpt.ai/v1</code></li>
+<li>США — <code>https://api.us.greenpt.ai/v1</code></li>
+</ul>
+<h2>Тарифы</h2>
+<p>Для языковых моделей цены указаны отдельно за миллион входных и выходных токенов. Стоимость распознавания речи рассчитывается по длительности аудио. В <a href="https://greenpt.com/models">каталоге моделей</a> указаны тарифы и размеры контекстных окон.</p>
+</div>
+</div>
+<footer class="footer"></footer>
+<script src="/assets/js/main.js"></script>
+<script src="/assets/js/components.js"></script>
+</body>
+</html>
